@@ -1,3 +1,6 @@
+
+
+
 Acesse o Grafana em seu navegador utilizando o endereço "http://grafana/.___._." ou http://IP_URL:3000, caso tenha alterado a porta. Use as credenciais padrão de nome de usuário "admin" e senha "admin" para fazer o login.
 
 ![Grafana_Login](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/grafana_10_debian12.png)
