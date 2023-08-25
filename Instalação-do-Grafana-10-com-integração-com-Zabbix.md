@@ -35,4 +35,42 @@ Chegou a hora da parte emocionante: a criação dos seus próprios gráficos! Em
 Acesse o Grafana e siga o caminho > + > Import para importar o arquivo JSON, disponível para download através deste [Link](https://grafana.com/grafana/dashboards/13817-downdetector/).
 IMAGEM IMPORTAÇÃO
 Após a conclusão da importação, você verá um resultado semelhante a este:
+IMAGM
+## EDITANDO O TEMPLATE
+Se você encontrar imagens quebradas (não carregadas), isso pode indicar que os links para as imagens estão inacessíveis.
 
+No caso de ter alterado o nome do template, host ou qualquer outra informação durante a importação dos dados no Zabbix, é importante notar que esses nomes devem ser idênticos aos utilizados na configuração. Caso contrário, pode ser necessário fazer edições individuais para garantir o funcionamento correto da integração.
+Caso você tenha modificado alguma configuração, basta seguir estas etapas: clique em "Sem Dados | Estável | Intermitente | Instável" > Editar. Em seguida, faça as edições necessárias de acordo com a sua situação atual.
+IMAGEM DADOS GRAFANA
+Para compreender as regras aplicadas a cada tipo de dado recebido, o processo é bastante simples. Ao acessar "Sem Dados | Estável | Intermitente | Instável" > Editar, você encontrará as regras a serem aplicadas exibidas em "Field" ou na lateral (dependendo da versão do Grafana que está utilizando). Essas regras serão detalhadas e explicadas para o seu entendimento.
+O processo básico aqui é interpretar os números inteiros que foram coletados no Zabbix e que foram ajustados no artigo anterior. Essa interpretação resulta em uma alteração na frase e na cor exibida conforme as regras a seguir:
+
+Números entre 0 e 1,9: A cor muda para verde e a frase é alterada para "ESTÁVEL".
+Números entre 2 e 2,9: A cor muda para amarelo e a frase é alterada para "INTERMITENTE".
+Números entre 3 e 5: A cor muda para vermelho e a frase é alterada para "INSTÁVEL".
+Se não houver nenhum dado disponível, a cor é alterada para verde e a frase para "SEM DADOS".
+
+Existe um pequeno problema no template em que ele exibe na lateral uma pequena frase escrita "Downdetector: {serviço}".
+IMAGEM
+Para corrigir isso, siga os passos abaixo:
+
+Clique em "Sem Dados | Estável | Intermitênte | Instável" > Editar.
+No campo "Field" ou na lateral (dependendo da versão do Grafana), encontre a opção "Text Mode".
+Altere a opção de "Auto" para "Value". Isso fará com que o texto fique centralizado e visualmente agradável.
+IMAGEM
+Você também tem a opção de personalizar ou substituir as imagens fornecidas. Se alguma imagem estiver quebrada ou você desejar fazer uma alteração, siga estas etapas simples:
+
+Clique sobre a imagem que deseja modificar.
+Selecione "Editar".
+Em "Text" (ou similar, dependendo da versão do Grafana), você encontrará um código semelhante ao exemplo abaixo:
+```
+<br><center><img src="https://www.protectsoftware.com.br/wp-content/uploads/2016/10/zoom-logo.fw_.png" width="80px" /></center>
+```
+Você também pode escolher hospedar a imagem desejada em uma URL pública ou em seu próprio servidor interno. Depois, basta substituir o caminho da imagem no mesmo local onde está a imagem atual e salvar as alterações.
+
+Se preferir, é possível ajustar o tamanho da imagem, aumentando ou diminuindo-a, e brincar com os redimensionamentos para criar um painel visualmente atraente. No final do código, você encontrará uma informação como "width="80px"", o que significa que a imagem será forçada a ter 80 pixels de largura, independentemente do tamanho original do arquivo. Recomendo o uso de imagens quadradas para obter um resultado agradável.
+
+Deixe a sua criatividade fluir ao criar um painel interessante para atender às necessidades do seu ambiente de trabalho. Monitore os serviços que são essenciais para o seu negócio ou aqueles que você deseja acompanhar de perto.
+
+No exemplo a seguir, compartilho uma dashboard que criei e utilizo para monitorar serviços bancários, bem como outros serviços essenciais para o nosso ramo. As alterações feitas no painel resultaram na seguinte visualização:
+IMAGEM DA MINHA DASH
