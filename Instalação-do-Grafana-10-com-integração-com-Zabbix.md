@@ -74,3 +74,5 @@ Deixe a sua criatividade fluir ao criar um painel interessante para atender às 
 
 No exemplo a seguir, compartilho uma dashboard que criei e utilizo para monitorar serviços bancários, bem como outros serviços essenciais para o nosso ramo. As alterações feitas no painel resultaram na seguinte visualização:
 IMAGEM DA MINHA DASH
+Se você deseja ter essa mesma versão do painel que editei, você pode fazer o download dele aqui. As imagens utilizadas podem ser buscadas na internet de acordo com as suas preferências.
+
