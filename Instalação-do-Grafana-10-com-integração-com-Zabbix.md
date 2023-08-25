@@ -8,26 +8,25 @@ Após realizar o login pela primeira vez, você receberá uma solicitação para
 Para integrar com a base de dados do Zabbix, siga estes passos:
 
 Acesse o menu (1) "Administração" (2) "Plugins" (3) e localize o plugin do Zabbix. Em seguida, clique sobre ele.
-IMAGEM
+![Grafana_Plugin](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/grafana_10_debian12_3.png)
 
 Digite "Zabbix" na barra de pesquisa (1) e depois clique sobre a opção encontrada (2).
-
-IMAGEM
+![Grafana_Plugin_Zabbix](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/grafana_10_debian12_4.png)
 Clique em Enable (1)
-IMAGEM
+![Ativa_plugin](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/grafana_10_debian12_5-1536x670.png)
 Retorne ao menu principal (1), acesse a seção "Connections" (2) e clique em "Data sources" (3).
-IMAGEM
+![Data_sources](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/grafana_10_debian12_6.png)
 Clique em Add data sourece
-IMAGEM
+![add_sources](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/grafana_10_debian12_7-1536x531.png)
 Digite "Zabbix" na barra de busca (1) e, em seguida, clique na opção correspondente (2).
-IMAGEM
+![zabbix_sources](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/grafana_10_debian12_8-1536x403.png)
 Agora, na seção de URL, digite "http://localhost/api_jsonrpc.php" ou insira os dados corretos da URL do seu servidor Zabbix.
-IMAGEM
+![conection_zabbix1](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/grafana_10_debian12_9-1536x841.png)
 IMAGEM (do meu grafana)
 Role a página um pouco mais e forneça o nome de usuário e senha do Zabbix (recomendo criar um usuário dedicado para essa integração).
-IMAGEM
+![usuario](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/grafana_10_debian12_10-1536x906.png)
 Clique em Save & test (1) Se tudo ocorrer bem você receberá uma mensagem de sucesso (2)
-IMAGEM
+![Teste](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/grafana_10_debian12_11.png)
 Chegou a hora da parte emocionante: a criação dos seus próprios gráficos! Embora o foco principal deste tutorial tenha sido a instalação, vamos dar um passo adiante e criar um painel de controle para os serviços do Downdetector. Isso nos permitirá visualizar e acompanhar de maneira eficaz o status desses serviços. Vamos lá!
 
 # CRIANDO UM PAINEL NO GRAFANA COM DADOS DO DOWNDETECTOR
@@ -35,7 +34,7 @@ Chegou a hora da parte emocionante: a criação dos seus próprios gráficos! Em
 Acesse o Grafana e siga o caminho > + > Import para importar o arquivo JSON, disponível para download através deste [Link](https://grafana.com/grafana/dashboards/13817-downdetector/).
 IMAGEM IMPORTAÇÃO
 Após a conclusão da importação, você verá um resultado semelhante a este:
-IMAGM
+![Template](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/Screenshot_9-1024x545.png)
 ## EDITANDO O TEMPLATE
 Se você encontrar imagens quebradas (não carregadas), isso pode indicar que os links para as imagens estão inacessíveis.
 
@@ -49,6 +48,7 @@ Números entre 0 e 1,9: A cor muda para verde e a frase é alterada para "ESTÁV
 Números entre 2 e 2,9: A cor muda para amarelo e a frase é alterada para "INTERMITENTE".
 Números entre 3 e 5: A cor muda para vermelho e a frase é alterada para "INSTÁVEL".
 Se não houver nenhum dado disponível, a cor é alterada para verde e a frase para "SEM DADOS".
+![parametros_cor](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/Screenshot_11.png)
 
 Existe um pequeno problema no template em que ele exibe na lateral uma pequena frase escrita "Downdetector: {serviço}".
 IMAGEM
@@ -57,7 +57,8 @@ Para corrigir isso, siga os passos abaixo:
 Clique em "Sem Dados | Estável | Intermitênte | Instável" > Editar.
 No campo "Field" ou na lateral (dependendo da versão do Grafana), encontre a opção "Text Mode".
 Altere a opção de "Auto" para "Value". Isso fará com que o texto fique centralizado e visualmente agradável.
-IMAGEM
+![serviços](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/Screenshot_12-1024x263.png)
+![serviço_estavel](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/Screenshot_13-1024x270.png)
 Você também tem a opção de personalizar ou substituir as imagens fornecidas. Se alguma imagem estiver quebrada ou você desejar fazer uma alteração, siga estas etapas simples:
 
 Clique sobre a imagem que deseja modificar.
@@ -73,6 +74,7 @@ Se preferir, é possível ajustar o tamanho da imagem, aumentando ou diminuindo-
 Deixe a sua criatividade fluir ao criar um painel interessante para atender às necessidades do seu ambiente de trabalho. Monitore os serviços que são essenciais para o seu negócio ou aqueles que você deseja acompanhar de perto.
 
 No exemplo a seguir, compartilho uma dashboard que criei e utilizo para monitorar serviços bancários, bem como outros serviços essenciais para o nosso ramo. As alterações feitas no painel resultaram na seguinte visualização:
-IMAGEM DA MINHA DASH
+![minhas_dash1](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/photo_2023-08-23_17-19-02.jpg)
+![minhas_dash2](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/photo_2023-08-23_17-19-20.jpg)
 Se você deseja ter essa mesma versão do painel que editei, você pode fazer o download dele aqui. As imagens utilizadas podem ser buscadas na internet de acordo com as suas preferências.
 
