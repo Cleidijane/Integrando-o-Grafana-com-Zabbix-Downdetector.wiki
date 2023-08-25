@@ -25,7 +25,8 @@ Digite "Zabbix" na barra de busca (1) e, em seguida, clique na opção correspon
 ![zabbix_sources](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/grafana_10_debian12_8-1536x403.png)
 Agora, na seção de URL, digite "http://localhost/api_jsonrpc.php" ou insira os dados corretos da URL do seu servidor Zabbix.
 ![conection_zabbix1](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/grafana_10_debian12_9-1536x841.png)
-IMAGEM (do meu grafana)
+![meu_conection](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/tempsnip.png)
+![url](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/tempsnip2.png)
 Role a página um pouco mais e forneça o nome de usuário e senha do Zabbix (recomendo criar um usuário dedicado para essa integração).
 ![usuario](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/grafana_10_debian12_10-1536x906.png)
 Clique em Save & test (1) Se tudo ocorrer bem você receberá uma mensagem de sucesso (2)
