@@ -30,3 +30,9 @@ Clique em Save & test (1) Se tudo ocorrer bem você receberá uma mensagem de su
 IMAGEM
 Chegou a hora da parte emocionante: a criação dos seus próprios gráficos! Embora o foco principal deste tutorial tenha sido a instalação, vamos dar um passo adiante e criar um painel de controle para os serviços do Downdetector. Isso nos permitirá visualizar e acompanhar de maneira eficaz o status desses serviços. Vamos lá!
 
+# CRIANDO UM PAINEL NO GRAFANA COM DADOS DO DOWNDETECTOR
+## IMPORTAÇÃO DO DASHBOARD
+Acesse o Grafana e siga o caminho > + > Import para importar o arquivo JSON, disponível para download através deste [Link](https://grafana.com/grafana/dashboards/13817-downdetector/).
+IMAGEM IMPORTAÇÃO
+Após a conclusão da importação, você verá um resultado semelhante a este:
+
