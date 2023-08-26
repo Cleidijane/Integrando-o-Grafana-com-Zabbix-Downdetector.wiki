@@ -54,7 +54,7 @@ Chegou a hora da parte emocionante: a criação dos seus próprios gráficos! Em
 ## IMPORTAÇÃO DO DASHBOARD
 Acesse o Grafana e siga o caminho > + > Import para importar o arquivo JSON, disponível para download através deste [Link](https://grafana.com/grafana/dashboards/13817-downdetector/).
 
-IMAGEM IMPORTAÇÃO
+![importeGrafana](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/importgrafama.png)
 
 Após a conclusão da importação, você verá um resultado semelhante a este:
 
@@ -66,7 +66,7 @@ Se você encontrar imagens quebradas (não carregadas), isso pode indicar que os
 No caso de ter alterado o nome do template, host ou qualquer outra informação durante a importação dos dados no Zabbix, é importante notar que esses nomes devem ser idênticos aos utilizados na configuração. Caso contrário, pode ser necessário fazer edições individuais para garantir o funcionamento correto da integração.
 Caso você tenha modificado alguma configuração, basta seguir estas etapas: clique em "Sem Dados | Estável | Intermitente | Instável" > Editar. Em seguida, faça as edições necessárias de acordo com a sua situação atual.
 
-IMAGEM DADOS GRAFANA
+![dadosgrafana](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/dadosgrafana.PNG)
 
 Para compreender as regras aplicadas a cada tipo de dado recebido, o processo é bastante simples. Ao acessar "Sem Dados | Estável | Intermitente | Instável" > Editar, você encontrará as regras a serem aplicadas exibidas em "Field" ou na lateral (dependendo da versão do Grafana que está utilizando). Essas regras serão detalhadas e explicadas para o seu entendimento.
 O processo básico aqui é interpretar os números inteiros que foram coletados no Zabbix e que foram ajustados no artigo anterior. Essa interpretação resulta em uma alteração na frase e na cor exibida conforme as regras a seguir:
@@ -80,15 +80,13 @@ Se não houver nenhum dado disponível, a cor é alterada para verde e a frase p
 
 Existe um pequeno problema no template em que ele exibe na lateral uma pequena frase escrita "Downdetector: {serviço}".
 
-IMAGEM
+![serviços](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/Screenshot_12-1024x263.png)
 
 Para corrigir isso, siga os passos abaixo:
 
 Clique em "Sem Dados | Estável | Intermitênte | Instável" > Editar.
 No campo "Field" ou na lateral (dependendo da versão do Grafana), encontre a opção "Text Mode".
 Altere a opção de "Auto" para "Value". Isso fará com que o texto fique centralizado e visualmente agradável.
-
-![serviços](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/Screenshot_12-1024x263.png)
 
 ![serviço_estavel](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/Screenshot_13-1024x270.png)
 
