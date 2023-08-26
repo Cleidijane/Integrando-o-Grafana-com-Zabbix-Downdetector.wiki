@@ -1,11 +1,17 @@
 ## INSTALAÇÃO DO GRAFANA COM A INTEGRAÇÃO DO PLUGIN ZABBIX
 
 ### Requisitos:
-Debian
+
+Debian:
+
 [Instalação Debian 12 Bookworm]
+
 [Instalação Debian 11 Bullseye]
+
 Zabbix:
+
 [Instalação do Zabbix 6 LTS ]
+
 [Instalação do Zabbix 6 LTS ]
 
 Instale as dependências necessárias.
