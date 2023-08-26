@@ -4,15 +4,11 @@
 
 Debian:
 
-[Instalação Debian 12 Bookworm]
-
-[Instalação Debian 11 Bullseye]
+[Instalado Debian 11 Bullseye]
 
 Zabbix:
 
-[Instalação do Zabbix 6 LTS ]
-
-[Instalação do Zabbix 6 LTS ]
+[Instalado do Zabbix 6 LTS ]
 
 Instale as dependências necessárias.
 ```
@@ -34,7 +30,7 @@ Instale o Grafana.
 ```
 sudo apt install grafana
 ```
-Instale o plugin Zabbix. Antes acesse o diretório sbin.
+Instale o plugin Zabbix. Antes, acesse o diretório sbin.
 ```
 cd /usr/sbin/
 grafana-cli plugins install alexanderzobnin-zabbix-app
@@ -117,8 +113,11 @@ Para compreender as regras aplicadas a cada tipo de dado recebido, o processo é
 O processo básico aqui é interpretar os números inteiros que foram coletados no Zabbix e que foram ajustados no artigo anterior. Essa interpretação resulta em uma alteração na frase e na cor exibida conforme as regras a seguir:
 
 Números entre 0 e 1,9: A cor muda para verde e a frase é alterada para "ESTÁVEL".
+
 Números entre 2 e 2,9: A cor muda para amarelo e a frase é alterada para "INTERMITENTE".
+
 Números entre 3 e 5: A cor muda para vermelho e a frase é alterada para "INSTÁVEL".
+
 Se não houver nenhum dado disponível, a cor é alterada para verde e a frase para "SEM DADOS".
 
 ![parametros_cor](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/Screenshot_11.png)
