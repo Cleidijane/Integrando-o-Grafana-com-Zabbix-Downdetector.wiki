@@ -153,5 +153,5 @@ No exemplo a seguir, compartilho uma dashboard que criei e utilizo para monitora
 ![minhas_dash1](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/photo_2023-08-23_17-19-02.jpg)
 ![minhas_dash2](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector/blob/main/imagens/photo_2023-08-23_17-19-20.jpg)
 
-Se você deseja ter essa mesma versão do painel que editei, você pode fazer o download dele [aqui](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector). As imagens utilizadas podem ser buscadas na internet de acordo com as suas preferências.
+Se você deseja ter essa mesma versão do painel que editei, você pode fazer o download do arquivo .JSON [aqui](https://github.com/Cleidijane/Integrando-o-Grafana-com-Zabbix-Downdetector). As imagens utilizadas podem ser buscadas na internet de acordo com as suas preferências.
 
