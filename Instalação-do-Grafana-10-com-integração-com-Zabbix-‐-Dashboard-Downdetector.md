@@ -1,5 +1,44 @@
+## INSTALAÇÃO DO GRAFANA COM A INTEGRAÇÃO DO PLUGIN ZABBIX
 
+### Requisitos:
+Debian
+[Instalação Debian 12 Bookworm]
+[Instalação Debian 11 Bullseye]
+Zabbix:
+[Instalação do Zabbix 6 LTS ]
+[Instalação do Zabbix 6 LTS ]
 
+Instale as dependências necessárias.
+```
+ sudo apt install gnupg2 apt-transport-https software-properties-common
+```
+Adicione a chave do repositório Grafana.
+```
+wget -q -O - https://packages.grafana.com/gpg.key | apt-key add -
+```
+Adicione o repositório Grafana.
+```
+echo "deb https://packages.grafana.com/oss/deb stable main" | tee -a /etc/apt/sources.list.d/grafana.list
+```
+Atualize o repositório.
+```
+sudo apt update
+```
+Instale o Grafana.
+```
+sudo apt install grafana
+```
+Instale o plugin Zabbix. Antes acesse o diretório sbin.
+```
+cd /usr/sbin/
+grafana-cli plugins install alexanderzobnin-zabbix-app
+```
+Recarregue o daemon e inicie o serviço do Grafana.
+```
+systemctl daemon-reload
+systemctl enable grafana-server
+systemctl start grafana-server
+```
 
 Acesse o Grafana em seu navegador utilizando o endereço "http://grafana/.___._." ou http://IP_URL:3000, caso tenha alterado a porta. Use as credenciais padrão de nome de usuário "admin" e senha "admin" para fazer o login.
 
