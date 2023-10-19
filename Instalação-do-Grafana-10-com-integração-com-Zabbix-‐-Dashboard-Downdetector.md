@@ -33,7 +33,7 @@ sudo apt install grafana
 Instale o plugin Zabbix. Antes, acesse o diretório sbin.
 ```
 cd /usr/sbin/
-grafana-cli plugins install alexanderzobnin-zabbix-app
+./grafana-cli plugins install alexanderzobnin-zabbix-app
 ```
 Recarregue o daemon e inicie o serviço do Grafana.
 ```
