@@ -8,7 +8,7 @@ Debian:
 
 Zabbix:
 
-[Instalado do Zabbix 6 LTS ]
+[Instalado do Zabbix LTS ]
 
 Instale as dependências necessárias.
 ```
